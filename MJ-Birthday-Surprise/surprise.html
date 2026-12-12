@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Special Surprise for MJ ❤️</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/surprise.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">For MJ ❤️</div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="memories.html">Memories</a>
+            <a href="surprise.html">Surprise</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+    </header>
+
+
+    <!-- Birthday Hero -->
+    <section class="surprise-hero">
+
+        <div class="surprise-hero-content">
+
+            <span class="small-heading">A little something for you</span>
+
+            <h1>Happy Birthday, Megha! ❤️</h1>
+
+            <p>
+                Today is not just another day.
+                Today is the day someone truly special was born.
+            </p>
+
+            <a href="#birthday-letter" class="btn">
+                Open Your Letter 💌
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Birthday Letter -->
+    <section class="birthday-letter" id="birthday-letter">
+
+        <div class="letter-container">
+
+            <span class="letter-icon">💌</span>
+
+            <h2>A Letter For You</h2>
+
+            <p class="letter-intro">
+                Dear MJ,
+            </p>
+
+            <div class="letter-content">
+
+                <p>
+                    Some people enter our lives and slowly become
+                    an important part of our story. You are one of
+                    those people.
+                </p>
+
+                <p>
+                    Every laugh, every silly conversation,
+                    every little memory we have created together
+                    is something I genuinely cherish.
+                </p>
+
+                <p>
+                    On your special day, I wish you endless happiness,
+                    beautiful opportunities, lots of success and
+                    everything your heart wishes for.
+                </p>
+
+                <p>
+                    Never stop smiling, never stop being yourself
+                    and never forget how special you are.
+                </p>
+
+                <p class="letter-ending">
+                    With lots of love and best wishes,<br>
+                    Your Best Friend ❤️
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Epic Birthday Surprise Reveal -->
+    <section class="gift-section" id="epic-surprise">
+
+        <span class="small-heading">WARNING: EXTREME HAPPINESS AHEAD ⚡</span>
+
+        <h2>MJ, Are You Ready for This?! 🎁</h2>
+
+        <p>
+            Ordinary birthday wishes are not enough for an extraordinary person.
+            So... we prepared something EXTRA!
+        </p>
+
+
+        <button class="magic-button" id="revealButton">
+            <span class="magic-icon">✦</span>
+            <span>Reveal the Magic</span>
+            <span class="magic-icon">✦</span>
+        </button>
+
+
+        <div class="hidden-surprise" id="hiddenSurprise">
+
+            <div class="birthday-crown">👑</div>
+
+            <p class="surprise-label">A VERY IMPORTANT ANNOUNCEMENT</p>
+
+            <h3>THE LEGENDARY MJ HAS ARRIVED! 🎉</h3>
+
+            <p class="surprise-subtitle">
+                The world got a little brighter the day you were born.
+            </p>
+
+            <div class="mj-award">
+                <div class="award-stars">✨ ⭐ ✨</div>
+                <div class="award-trophy">🏆</div>
+
+                <h4>THE OFFICIAL MJ AWARD</h4>
+
+                <p class="award-title">
+                    QUEEN OF GOOD VIBES
+                </p>
+
+                <p>
+                    For outstanding achievements in:
+                </p>
+
+                <ul>
+                    <li>Making people smile without even trying 😁</li>
+                    <li>Being wonderfully unpredictable 🤪</li>
+                    <li>Creating unforgettable memories 💖</li>
+                    <li>Being 100% ORIGINAL — no replacement available! 👑</li>
+                </ul>
+
+                <div class="award-footer">
+                    Awarded with unlimited friendship and love ❤️
+                </div>
+            </div>
+
+            <div class="birthday-wishes">
+                <h4>YOUR NEXT YEAR'S MISSIONS 🚀</h4>
+
+                <div class="wish-item">💰 Collect more success than you can imagine.</div>
+                <div class="wish-item">✈️ Visit places that take your breath away.</div>
+                <div class="wish-item">😂 Laugh until your stomach hurts.</div>
+                <div class="wish-item">🌈 Never let life steal your beautiful smile.</div>
+                <div class="wish-item">💖 Stay crazy, stay kind, stay YOU!</div>
+            </div>
+
+            <div class="final-surprise-message">
+                <div class="big-heart">💗</div>
+                <h3>One MJ. One Original. Absolutely UNREPLACEABLE.</h3>
+                <p>
+                    Happy Birthday, MJ! The world is lucky to have you,
+                    and I'm lucky to call you my friend.
+                </p>
+                <span>— Your Best Friend ❤️</span>
+            </div>
+
+        </div>
+
+        <div id="confettiContainer" class="confetti-container"></div>
+
+    </section>
+
+
+
+    <!-- Friendship Quiz -->
+    <section class="quiz-section">
+
+        <h2>How Well Do You Know Our Friendship? 💗</h2>
+
+        <p class="quiz-description">
+            Let's see how well you remember our little friendship!
+        </p>
+
+        <div class="quiz-container" id="quizContainer">
+
+            <h3 id="question">Question will appear here</h3>
+
+            <div class="quiz-options" id="quizOptions"></div>
+
+            <p id="quizFeedback"></p>
+
+            <button class="btn" id="nextQuestionButton" hidden>
+                Next Question →
+            </button>
+
+            <h3 id="quizResult" hidden></h3>
+
+        </div>
+
+    </section>
+
+
+    <!-- Birthday Music -->
+    <section class="music-section">
+
+        <span class="small-heading">A SOUNDTRACK FOR YOUR SPECIAL DAY 🎀</span>
+
+        <h2>A Little Music For You 🎵</h2>
+
+        <p>Because every beautiful birthday deserves its own soundtrack.</p>
+
+        <div class="music-player-card">
+
+            <div class="music-disc">🎵</div>
+
+            <h3>A Song Just For MJ</h3>
+
+            <p>Press play and enjoy your special moment ❤️</p>
+
+            <audio id="birthdayMusic" controls autoplay loop>
+                <source src="assets/music/birthday-song.mp3" type="audio/mpeg">
+                Your browser does not support audio playback.
+            </audio>
+
+            <button class="music-play-button" id="playMusicButton">
+                <span>♫</span> Play Our Song
+            </button>
+
+            <span class="music-footer">Made with friendship &amp; lots of love 💗</span>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- Final Wish -->
+    <section class="final-wish">
+
+        <h2>Once Again, Happy Birthday MJ! ❤️</h2>
+
+        <p>
+            Keep shining, keep smiling and keep making this world
+            a little more beautiful just by being you.
+        </p>
+
+        <span>Made with ❤️ just for you</span>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with love for MJ ❤️ | A friendship full of memories.</p>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/countdown.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/surprise.js"></script>
+    
+
+</body>
+
+</html>

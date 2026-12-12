@@ -1,0 +1,263 @@
+
+/* =========================================
+   MJ BIRTHDAY SURPRISE
+   RESPONSIVE STYLESHEET
+========================================= */
+
+
+/* TABLETS */
+
+@media screen and (max-width: 992px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .about-content {
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 320px;
+    }
+
+    .memory-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .memory-card:last-child {
+        grid-column: span 2;
+        width: 50%;
+        justify-self: center;
+    }
+
+}
+
+
+/* MOBILE DEVICES */
+
+@media screen and (max-width: 768px) {
+
+    /* NAVIGATION */
+
+    .navbar {
+        min-height: 65px;
+    }
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 25px 0;
+        background: white;
+        flex-direction: column;
+        gap: 22px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+
+    /* HERO SECTION */
+
+    .hero {
+        min-height: 520px;
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-subtitle {
+        letter-spacing: 2px;
+    }
+
+    .hero-decoration {
+        font-size: 100px;
+        right: 5%;
+        top: 5%;
+    }
+
+
+    /* COMMON SECTIONS */
+
+    section {
+        padding: 75px 0;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .section-description {
+        font-size: 13px;
+        padding: 0 10px;
+    }
+
+
+    /* COUNTDOWN */
+
+    .countdown-container {
+        gap: 15px;
+    }
+
+    .countdown-box {
+        width: 125px;
+        padding: 20px 10px;
+    }
+
+    .countdown-box span {
+        font-size: 32px;
+    }
+
+
+    /* ABOUT SECTION */
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .about-image {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-text h3 {
+        font-size: 34px;
+    }
+
+
+    /* MEMORIES */
+
+    .memory-container {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .memory-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .memory-card img {
+        height: 240px;
+    }
+
+
+    /* FOOTER */
+
+    #footer {
+        padding: 35px 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE DEVICES */
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        padding: 13px 24px;
+        font-size: 12px;
+    }
+
+    .section-title {
+        font-size: 31px;
+    }
+
+    .countdown-container {
+        gap: 12px;
+    }
+
+    .countdown-box {
+        width: calc(50% - 12px);
+        padding: 18px 8px;
+    }
+
+    .countdown-box span {
+        font-size: 29px;
+    }
+
+    .about-image {
+        width: 90%;
+    }
+
+    .about-image img {
+        height: 270px;
+    }
+
+    .memory-card img {
+        height: 200px;
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

@@ -1,0 +1,922 @@
+/* =================================
+   MJ BIRTHDAY - SURPRISE PAGE
+================================= */
+
+/* Birthday Hero */
+.surprise-hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 80px;
+    background:
+        radial-gradient(circle at top left, #ffe0ec, transparent 45%),
+        linear-gradient(135deg, #fff5f8, #eee5ff);
+
+    background-image:
+        linear-gradient(rgba(255, 240, 248, 0.65),
+            rgba(240, 225, 255, 0.65)),
+        url("../assets/images/birthday-background.jpg");
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+.surprise-hero-content {
+    max-width: 800px;
+}
+
+.small-heading {
+    display: inline-block;
+    color: #c45b8b;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.surprise-hero h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 5rem;
+    color: #cf568c;
+    margin-bottom: 20px;
+}
+
+.surprise-hero p {
+    font-size: 1.1rem;
+    color: #756575;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Birthday Letter */
+
+.birthday-letter {
+    padding: 90px 20px;
+    background: #fffafd;
+}
+
+.letter-container {
+    max-width: 750px;
+    margin: auto;
+    padding: 50px 55px;
+    background: linear-gradient(145deg, #fff, #fff4f8);
+    border: 1px solid #f5d8e5;
+    border-radius: 15px;
+    box-shadow: 0 15px 45px rgba(183, 111, 111, 0.12);
+    text-align: center;
+    
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.78),
+            rgba(255, 245, 250, 0.78)),
+        url("../assets/images/letter-background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.letter-icon {
+    font-size: 3rem;
+}
+
+.letter-container h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 3rem;
+    color: #c65388;
+    margin: 15px 0 30px;
+}
+
+.letter-intro {
+    text-align: left;
+    font-weight: 600;
+    color: #bd5685;
+    font-size: 1.1rem;
+}
+
+.letter-content {
+    text-align: left;
+    color: #302d2d;
+    line-height: 2;
+    font-size: 1rem;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+}
+
+.letter-ending {
+    color: #c65388;
+    font-family: "Dancing Script", cursive;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+
+/* Gift Reveal */
+
+.gift-section {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fce4ec, #eee5ff);
+}
+
+.gift-section h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 3rem;
+    color: #c65388;
+    margin-bottom: 15px;
+}
+
+.gift-section>p {
+    color: #756575;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.hidden-surprise {
+    display: none;
+    max-width: 650px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(170, 100, 140, 0.15);
+    animation: revealGift 0.7s ease;
+}
+
+.hidden-surprise.show {
+    display: block;
+}
+
+.gift-emoji {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+.hidden-surprise h3 {
+    color: #c65388;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.hidden-surprise p {
+    color: #756575;
+    line-height: 1.8;
+}
+
+@keyframes revealGift {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Friendship Quiz */
+
+.quiz-section {
+    padding: 90px 20px;
+    text-align: center;
+    background: #fffafd;
+}
+
+.quiz-section h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 3rem;
+    color: #c65388;
+    margin-bottom: 15px;
+}
+
+.quiz-description {
+    color: #756575;
+    margin-bottom: 35px;
+}
+
+.quiz-container {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px 30px;
+    background: #fff;
+    border: 1px solid #f4dce8;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(170, 100, 140, 0.1);
+}
+
+.quiz-container h3 {
+    color: #76516b;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.quiz-option {
+    padding: 15px;
+    border: 1px solid #edc9db;
+    border-radius: 10px;
+    background: #fff6fa;
+    color: #76516b;
+    font-family: "Poppins", sans-serif;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.quiz-option:hover:not(:disabled) {
+    background: #f8dce9;
+    transform: translateY(-3px);
+}
+
+.quiz-option:disabled {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.quiz-option.correct {
+    background: #dff5e5;
+    border-color: #75bd8b;
+    color: #27683d;
+}
+
+.quiz-option.wrong {
+    background: #ffe1e1;
+    border-color: #e69a9a;
+    color: #a33b3b;
+}
+
+#quizFeedback {
+    min-height: 30px;
+    margin: 20px 0;
+    color: #c65388;
+    font-weight: 500;
+}
+
+#quizResult {
+    margin-top: 25px;
+    color: #c65388;
+    font-family: "Dancing Script", cursive;
+    font-size: 2rem;
+}
+
+
+/* BEAUTIFUL NEXT QUESTION BUTTON */
+
+#nextQuestionButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 25px;
+    padding: 14px 32px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(135deg, #e879aa, #a77be8);
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 22px rgba(190, 100, 160, 0.25);
+
+    transition: all 0.3s ease;
+}
+
+#nextQuestionButton:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(190, 100, 160, 0.35);
+    background: linear-gradient(135deg, #d95d9b, #9163d5);
+}
+
+#nextQuestionButton span {
+    font-size: 19px;
+    transition: transform 0.3s ease;
+}
+
+#nextQuestionButton:hover span {
+    transform: translateX(5px);
+}
+
+#nextQuestionButton:active {
+    transform: scale(0.96);
+}
+
+#nextQuestionButton[hidden] {
+    display: none;
+}
+
+
+/* Music Section */
+
+.music-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fce4ec, #f0e6ff);
+}
+
+.music-section h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 3rem;
+    color: #c65388;
+    margin-bottom: 15px;
+}
+
+.music-section p {
+    color: #756575;
+    margin-bottom: 25px;
+}
+
+.music-section audio {
+    width: 100%;
+    max-width: 450px;
+}
+
+.music-note {
+    font-size: 0.85rem;
+    margin-top: 15px;
+}
+
+/* Final Wish */
+
+.final-wish {
+    padding: 90px 20px;
+    text-align: center;
+    background: #fffafd;
+}
+
+.final-wish h2 {
+    font-family: "Dancing Script", cursive;
+    font-size: 3.3rem;
+    color: #c65388;
+    margin-bottom: 20px;
+}
+
+.final-wish p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #756575;
+    line-height: 1.9;
+}
+
+.final-wish span {
+    color: #c65388;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .surprise-hero {
+        min-height: 70vh;
+    }
+
+    .surprise-hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .letter-container {
+        padding: 35px 25px;
+    }
+
+    .gift-section h2,
+    .quiz-section h2,
+    .music-section h2 {
+        font-size: 2.5rem;
+    }
+
+    .final-wish h2 {
+        font-size: 2.7rem;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .surprise-hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .small-heading {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+    }
+
+    .letter-container {
+        padding: 30px 20px;
+    }
+
+    .letter-container h2 {
+        font-size: 2.5rem;
+    }
+
+    .quiz-container {
+        padding: 30px 18px;
+    }
+
+    .quiz-options {
+        grid-template-columns: 1fr;
+    }
+
+    .gift-section h2,
+    .quiz-section h2,
+    .music-section h2 {
+        font-size: 2.2rem;
+    }
+
+    .final-wish h2 {
+        font-size: 2.3rem;
+    }
+
+}
+
+
+/* =================================
+   EPIC MJ BIRTHDAY SURPRISE
+================================= */
+
+#epic-surprise {
+    position: relative;
+    overflow: hidden;
+}
+
+#epic-surprise>.small-heading {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #e75480;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+#epic-surprise #revealButton {
+    margin-top: 20px;
+    animation: magicPulse 1.8s infinite;
+}
+
+.hidden-surprise {
+    display: none;
+    margin: 45px auto 20px;
+    max-width: 750px;
+    padding: 30px 20px;
+    opacity: 0;
+}
+
+.hidden-surprise.show {
+    display: block;
+    animation: surpriseAppear 1s ease forwards;
+}
+
+.birthday-crown {
+    font-size: 75px;
+    animation: crownBounce 1.5s ease-in-out infinite;
+}
+
+.surprise-label {
+    color: #e75480;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.hidden-surprise>h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(32px, 6vw, 52px);
+    color: #d63384;
+    margin: 15px 0;
+}
+
+.surprise-subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.mj-award {
+    background: linear-gradient(145deg, #fff0f5, #f4e8ff);
+    border: 2px solid #e8a4c2;
+    border-radius: 25px;
+    padding: 30px 25px;
+    margin: 30px auto;
+    box-shadow: 0 15px 40px rgba(180, 80, 130, 0.15);
+    animation: awardFloat 4s ease-in-out infinite;
+}
+
+.award-stars {
+    font-size: 25px;
+}
+
+.award-trophy {
+    font-size: 65px;
+    margin: 10px 0;
+}
+
+.mj-award h4,
+.birthday-wishes h4 {
+    color: #b83275;
+    letter-spacing: 2px;
+    font-size: 15px;
+}
+
+.award-title {
+    font-size: 24px;
+    font-weight: 800;
+    color: #d63384;
+    margin: 15px 0;
+}
+
+.mj-award ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.mj-award li {
+    background: rgba(255, 255, 255, 0.65);
+    padding: 12px;
+    border-radius: 12px;
+    margin: 9px 0;
+    font-size: 14px;
+}
+
+.award-footer {
+    border-top: 1px dashed #d98caf;
+    padding-top: 15px;
+    color: #a52a65;
+    font-weight: 600;
+}
+
+.birthday-wishes {
+    margin: 40px auto;
+}
+
+.birthday-wishes h4 {
+    margin-bottom: 20px;
+}
+
+.wish-item {
+    background: white;
+    border-radius: 15px;
+    padding: 14px;
+    margin: 12px 0;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+    animation: wishSlide 0.7s ease both;
+}
+
+.wish-item:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.wish-item:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.wish-item:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.wish-item:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+.wish-item:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+.final-surprise-message {
+    background: linear-gradient(135deg, #ffe0ed, #eee0ff);
+    border-radius: 25px;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.big-heart {
+    font-size: 55px;
+    animation: heartBeat 1.2s infinite;
+}
+
+.final-surprise-message h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(25px, 5vw, 38px);
+    color: #bd3475;
+}
+
+.final-surprise-message p {
+    line-height: 1.8;
+}
+
+.final-surprise-message span {
+    font-weight: 700;
+    color: #bd3475;
+}
+
+/* Confetti celebration */
+
+.confetti-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.confetti-piece {
+    position: absolute;
+    top: -40px;
+    animation: confettiFall 4s linear forwards;
+}
+
+/* Animations */
+
+@keyframes magicPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.06);
+    }
+}
+
+@keyframes surpriseAppear {
+    from {
+        opacity: 0;
+        transform: translateY(45px) scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes crownBounce {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+@keyframes awardFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes wishSlide {
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes heartBeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(700px) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .mj-award {
+        padding: 22px 15px;
+    }
+
+    .mj-award li {
+        font-size: 13px;
+    }
+
+    .birthday-crown {
+        font-size: 60px;
+    }
+}
+
+
+
+/* =================================
+   BEAUTIFUL BIRTHDAY BUTTONS
+================================= */
+
+/* Main surprise reveal button */
+
+.magic-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    margin: 30px auto;
+    padding: 17px 32px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50px;
+    background: linear-gradient(120deg, #e75480, #b56be8, #e75480);
+    background-size: 200% auto;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(205, 75, 145, 0.3);
+    transition: all 0.35s ease;
+    animation: magicGlow 2.5s infinite;
+}
+
+.magic-button:hover {
+    transform: translateY(-5px) scale(1.04);
+    background-position: right center;
+    box-shadow: 0 15px 35px rgba(205, 75, 145, 0.45);
+}
+
+.magic-button:active {
+    transform: scale(0.96);
+}
+
+.magic-icon {
+    font-size: 20px;
+}
+
+/* Music player card */
+
+.music-player-card {
+    max-width: 440px;
+    width: 90%;
+    margin: 35px auto;
+    padding: 35px 25px;
+    box-sizing: border-box;
+    border-radius: 28px;
+    background: linear-gradient(145deg, #fff0f6, #f2eaff);
+    border: 1px solid rgba(215, 130, 180, 0.3);
+    box-shadow: 0 15px 40px rgba(160, 90, 150, 0.13);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.music-disc {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    background: linear-gradient(135deg, #e75480, #b56be8);
+    color: white;
+    box-shadow: 0 8px 25px rgba(205, 75, 145, 0.3);
+    animation: musicFloat 3s ease-in-out infinite;
+}
+
+.music-player-card h3 {
+    color: #b83275;
+    margin: 20px 0 5px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+}
+
+.music-player-card p {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.music-player-card audio {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    margin: 10px auto 22px;
+}
+
+/* Matching music button */
+
+.music-play-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 260px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(120deg, #e75480, #b56be8);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(205, 75, 145, 0.25);
+    transition: all 0.3s ease;
+}
+
+.music-play-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(205, 75, 145, 0.4);
+}
+
+.music-play-button:active {
+    transform: scale(0.96);
+}
+
+.music-play-button span {
+    font-size: 20px;
+}
+
+.music-footer {
+    display: block;
+    margin-top: 22px;
+    color: #a65b88;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+/* Animations */
+
+@keyframes magicGlow {
+
+    0%,
+    100% {
+        box-shadow: 0 10px 25px rgba(205, 75, 145, 0.25);
+    }
+
+    50% {
+        box-shadow: 0 10px 35px rgba(205, 75, 145, 0.55);
+    }
+}
+
+@keyframes musicFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(5deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .magic-button {
+        padding: 15px 22px;
+        font-size: 13px;
+    }
+
+    .music-player-card {
+        padding: 28px 18px;
+    }
+}

@@ -1,0 +1,345 @@
+
+/* =================================
+   MJ BIRTHDAY COUNTDOWN PAGE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+.countdown-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+
+    background:
+        radial-gradient(circle at top left, #ffe0ed, transparent 45%),
+        radial-gradient(circle at bottom right, #e6d9ff, transparent 45%),
+        linear-gradient(135deg, #fff7fa, #f5efff);
+}
+
+.countdown-card {
+    width: 100%;
+    max-width: 750px;
+    padding: 55px 35px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 30px;
+
+    box-shadow: 0 20px 70px rgba(170, 100, 150, 0.13);
+    backdrop-filter: blur(15px);
+
+    animation: fadeIn 1.2s ease;
+}
+
+.birthday-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.small-heading {
+    color: #c06b9a;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.countdown-card h1 {
+    color: #b84d85;
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.countdown-card h2 {
+    color: #8d65b8;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.countdown-message {
+    max-width: 520px;
+    margin: 0 auto 35px;
+    color: #777;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.countdown-timer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    min-width: 105px;
+    padding: 20px 12px;
+
+    background: linear-gradient(145deg, #fff0f6, #f3eaff);
+    border: 1px solid #f5d8e8;
+    border-radius: 18px;
+}
+
+.time-box span {
+    display: block;
+    color: #b84d85;
+    font-size: 35px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.time-box small {
+    display: block;
+    color: #8d65b8;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.birthday-date {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 22px;
+
+    background: #fff0f7;
+    color: #b84d85;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.bottom-message {
+    margin-top: 25px;
+    color: #999;
+    font-size: 13px;
+}
+
+/* =================================
+   BIRTHDAY FIREWORKS CELEBRATION
+================================= */
+
+#birthdayCelebration {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        radial-gradient(circle at center, #54245e, #170d30 75%);
+
+    animation: celebrationAppear 0.8s ease;
+}
+
+.celebration-content {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+
+    animation: celebrationZoom 1s ease;
+}
+
+.celebration-content h1 {
+    color: #fff;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(42px, 8vw, 85px);
+
+    text-shadow:
+        0 0 10px #ff8ac5,
+        0 0 30px #ff4fa3,
+        0 0 60px #b56bff;
+
+    margin: 25px 0;
+}
+
+.celebration-content h2 {
+    color: #ffd6ec;
+    font-size: clamp(20px, 4vw, 32px);
+    margin-bottom: 18px;
+}
+
+.celebration-content p {
+    color: #fff;
+    font-size: 17px;
+}
+
+.celebration-fireworks {
+    font-size: clamp(28px, 5vw, 55px);
+    letter-spacing: 8px;
+    animation: fireworksPulse 1s ease-in-out infinite alternate;
+}
+
+/* FALLING CONFETTI */
+
+.celebration-particle {
+    position: absolute;
+    top: -60px;
+    z-index: 2;
+
+    pointer-events: none;
+
+    animation: confettiFall 4s linear infinite;
+}
+
+/* ANIMATIONS */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes celebrationAppear {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes celebrationZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fireworksPulse {
+    from {
+        transform: scale(0.9);
+        opacity: 0.7;
+    }
+
+    to {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(-10vh) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(115vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .countdown-card {
+        padding: 40px 18px;
+    }
+
+    .countdown-card h1 {
+        font-size: 36px;
+    }
+
+    .countdown-card h2 {
+        font-size: 18px;
+    }
+
+    .countdown-message {
+        font-size: 13px;
+    }
+
+    .countdown-timer {
+        gap: 10px;
+    }
+
+    .time-box {
+        min-width: 75px;
+        padding: 15px 8px;
+    }
+
+    .time-box span {
+        font-size: 26px;
+    }
+
+    .birthday-date {
+        font-size: 11px;
+    }
+
+    .celebration-content p {
+        font-size: 14px;
+    }
+
+    .celebration-fireworks {
+        letter-spacing: 3px;
+    }
+}
+
+
+/* CELEBRATION BUTTON */
+
+#startCelebrationButton {
+    margin-top: 35px;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(135deg, #f178ae, #a477e8);
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    box-shadow: 0 8px 25px rgba(220, 100, 170, 0.35);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#startCelebrationButton:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 12px 30px rgba(220, 100, 170, 0.5);
+}
